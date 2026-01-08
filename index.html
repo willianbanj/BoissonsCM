@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BoissonsCM — Jus Premium</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo-badge">Bcm</div>
+      <div class="brand-text">
+        <span class="name">Boissons</span><span class="accent">CM</span>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <button class="btn subtle" id="btn-contact">Commander</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1> Délices fruités </h1>
+
+      <p id="slogan" >recettes fraîches, pressées avec amour. Choisis, commande, savoure.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="search">
+        <input id="search" placeholder="Rechercher un jus..." />
+      </div>
+      <div class="filters">
+        <select id="filter">
+          <option value="all">Tous</option>
+          <option value="pressé">Pressés</option>
+          <option value="naturel">Naturel</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="produits" class="grid" aria-live="polite">
+      <!-- Cartes générées par script.js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="annee"></span> BoissonsCM — Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body><!-- Bouton panier flottant -->
+<button id="cart-btn" class="cart-btn">🛒 <span id="cart-count">0</span></button>
+
+<!-- Panier -->
+<div id="cart" class="cart hidden">
+  <div class="cart-header">
+    <h2>Votre panier</h2>
+    <button id="close-cart">✖</button>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-footer">
+    <div class="total">Total : <span id="cart-total">0</span> FCFA</div>
+    <button id="checkout" class="btn primary">Commander via WhatsApp</button>
+  </div>
+</div>
+<!-- Formulaire client avant commande -->
+<div id="customer-info" class="customer-info">
+  <h2>Informations pour la commande</h2>
+  <form id="order-form">
+    <label for="name">Nom :</label>
+    <input type="text" id="name" required>
+
+    <label for="phone">Téléphone :</label>
+    <input type="tel" id="phone" required>
+
+    <label for="address">Adresse :</label>
+    <textarea id="address" rows="3" required></textarea>
+
+    <button type="submit">Envoyer la commande</button>
+  </form>
+</div>
+
+<!-- Footer / infos du site -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <!-- Bloc contact -->
+    <div class="footer-section">
+  <h3>Contact</h3>
+
+  <div class="contact-item">
+    <span class="icon-circle">
+      <i class="fas fa-phone"></i>
+    </span>
+    <a href="tel:+237689746455">+237 689 746 455</a>
+  </div>
+
+  <div class="contact-item">
+    <span class="icon-circle">
+      <i class="fas fa-envelope"></i>
+    </span>
+    <a href="mailto:njinkew@gmail.com">njinkew@gmail.com</a>
+  </div>
+
+  <div class="contact-item">
+    <span class="icon-circle">
+      <i class="fas fa-location-dot"></i>
+    </span>
+    <span>Douala, Cameroun</span>
+  </div>
+</div>
+
+    <!-- a propos -->
+  <div class="footer-section">
+    
+    <h3>A propos de BoissonsCM</h3>
+    <p> Bienvenue chez BoissonsCM! Notre mission est de vous offrir une dose quotidienne de vitalité pure.
+       Nous proposons des jus pressés à froid 100% bio,
+        sans sucres ajoutés et riches en nutriments essentiels.
+         Convaincus des bienfaits d'une alimentation équilibrée, 
+         nous sélectionnons méticuleusement chaque fruit 
+      et légume pour vous garantir une qualité et une fraîcheur optimales, de la ferme à votre bouteille.
+     </p>
+
+  </div>
+  
+
+    <!-- Bloc réseaux sociaux -->
+    <div class="footer-section">
+      <h3>Suivez-nous</h3>
+      <div class="social-links">
+  <a href="#" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+  <a href="#" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+  <a href="#" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
+    
+  </div>
+<footer class="site-footer">
+  <div class="footer-container">
+
+  <div class="footer-bottom">
+    <p>Merci et à très vite pour plus de fraîcheur et de saveurs !</p>
+    © 2026 BoissonsCM — Tous droits réservés
+  </div>
+</footer>  

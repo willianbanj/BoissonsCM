@@ -1,0 +1,56 @@
+[
+  {
+    "nom": "Jus d'Ananas",
+    "prix": 700,
+    "image": "images/ananas.jpg",
+    "type": "naturel",
+    "color": "#f6c84c",
+    "badge": "Ananas",
+    "description": "Sucré et frais, pressé à froid."
+  },
+  {
+    "nom": "Jus de Clémentine",
+    "prix": 700,
+    "image": "images/clementine.jpg",
+    "type": "pressé",
+    "color": "#ff9f43",
+    "badge": "Clémentine",
+    "description": "Acidulé, saveur vive et naturelle."
+  },
+  {
+    "nom": "Jus de Gingembre au Citron",
+    "prix": 700,
+    "image": "images/gingembre-citron.jpg",
+    "type": "naturel",
+    "color": "#f4b400",
+    "badge": "Épicé",
+    "description": "Tonique et rafraîchissant."
+  },
+  {
+    "nom": "Jus de Pomme",
+    "prix": 700,
+    "image": "images/pomme.jpg",
+    "type": "pressé",
+    "color": "#7bc96f",
+    "badge": "Pomme",
+    "description": "Douceur fruitée, pressé maison."
+  },
+  {
+    "nom": "Jus de Mangue",
+    "prix": 700,
+    "image": "images/mangue.jpg",
+    "type": "naturel",
+    "color": "#ffb84d",
+    "badge": "Mangue",
+    "description": "Onctueux et parfumé."
+  },
+  {
+    "nom": "Jus d'Orange",
+    "prix": 700,
+    "image": "images/orange.jpg",
+    "type": "pressé",
+    "color": "#ff7a29",
+    "badge": "Orange",
+    "description": "Classique, plein de vitamine C."
+  }
+]
